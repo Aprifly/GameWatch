@@ -1,0 +1,9 @@
+{
+  "state_url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/GameWatch/main/data/state.json",
+  "poll_interval_seconds": 15,
+  "napcat_api_url": "http://127.0.0.1:3000",
+  "napcat_token": "PUT_YOUR_LOCAL_NAPCAT_TOKEN_HERE",
+  "qq_group_id": "655845729",
+  "notify_on_first_run": false,
+  "notify_unknown_transitions": false
+}

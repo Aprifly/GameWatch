@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "observed_at": null,
+  "meaning": "Initial placeholder. Run the GitHub Actions workflow to generate a fresh observation.",
+  "games": [
+    {
+      "id": "wuthering-waves",
+      "name": "鸣潮",
+      "status": "unknown",
+      "detail": "No verified probe targets configured"
+    },
+    {
+      "id": "neverness-to-everness",
+      "name": "异环",
+      "status": "unknown",
+      "detail": "No verified probe targets configured"
+    },
+    {
+      "id": "blue-star-journey",
+      "name": "蓝色星原：旅谣",
+      "status": "unknown",
+      "detail": "No verified probe targets configured"
+    },
+    {
+      "id": "dnf",
+      "name": "地下城与勇士（DNF）",
+      "status": "unknown",
+      "detail": "No verified probe targets configured"
+    }
+  ]
+}

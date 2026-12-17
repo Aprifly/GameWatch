@@ -1,0 +1,29 @@
+{
+  "games": [
+    {
+      "id": "wuthering-waves",
+      "name": "鸣潮",
+      "enabled": false,
+      "targets": []
+    },
+    {
+      "id": "neverness-to-everness",
+      "name": "异环",
+      "enabled": false,
+      "targets": []
+    },
+    {
+      "id": "blue-star-journey",
+      "name": "蓝色星原：旅谣",
+      "enabled": false,
+      "targets": []
+    },
+    {
+      "id": "dnf",
+      "name": "地下城与勇士（DNF）",
+      "enabled": false,
+      "targets": []
+    }
+  ],
+  "timeout_seconds": 5
+}
