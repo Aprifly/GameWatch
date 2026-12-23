@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-23T16:42:56.485290+00:00",
+  "observed_at": "2026-12-23T17:28:34.937036+00:00",
   "meaning": "Endpoint reachability only; not authoritative game login/server status.",
   "games": [
     {
